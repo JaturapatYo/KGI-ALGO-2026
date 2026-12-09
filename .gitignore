@@ -1,0 +1,41 @@
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+
+# Python & Tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local Data, Models, Logs & Archives
+*.csv
+*.parquet
+*.xlsx
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.zip
+*.rar
+*.7z
+*.pdf
+*.exe
+*.dll
+*.log
+data/
+result/
+results/
+
+# OS & Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
